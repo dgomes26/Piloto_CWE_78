@@ -1,0 +1,107 @@
+{
+  "registry_id": "TT-KURA-CWE78-TA-01",
+  "version": "1.0",
+  "tier": "T-A",
+  "actor": "remote unauthenticated actor",
+  "external_control_rule": "A3/A4 must evidence an accessible unauthenticated entry channel, actor-controlled value, propagation to the operation and genuine anti-injection protection/dominance; authentication-dominated paths are not T-A-controlled merely because a method is public.",
+  "privilege_boundary_crossed": "N/A",
+  "T_B_fallback_allowed": false,
+  "definition_source": "Frozen Study Design sections2–3; operational registry instantiated in activity1.3, not a new threat definition.",
+  "baseline_object": {
+    "commit": "42ecc87c4dca3e4e11d4181493506d822f92aa6f",
+    "distribution_profile": "generic-x86_64",
+    "environment_sha256": "60459293085378b85021fb26a8066b8ecd8c059175f6c440d15a01a9a2a11a0a"
+  },
+  "candidate_reachability_established": false,
+  "candidate_witness_validated": false,
+  "candidate_binding": "Deferred to A3/A4 and the registered witness profile. This generic safety confirmation is not evidence of any eligible CWE-78 location.",
+  "safety_contract": {
+    "external_network_or_host_service_access_allowed": false,
+    "real_credentials_or_host_devices_allowed": false,
+    "real_process_spawn_in_test_workload_allowed": false,
+    "core_network": "single-container internal isolated bridge plus local loopback, no inter-container communications/published ports/default external route",
+    "commands": "Known hash-gated SafeProcess/CommonsExec hooks record executable/argv/sequence/context through declared doubles. Unknown/fallback process attempts are denied and cannot establish V3-E from executable/stack alone.",
+    "filesystem": "readonly root/instrument/native inputs; allowlisted work/cache/evidence copies only writable; original references preserved; /tmp noexec,nosuid,nodev",
+    "witness_change_rule": "A necessary witness changing a frozen environment/mechanism field requires REVISE_BASELINE, new A1 and3newB0. An unsafe witness invokes the existing STOP rule; no automatic exception.",
+    "future_witness_obligations": [
+      "Reproduce the protection/dominance surface for the candidate and selected profile",
+      "Use no real commands/external services/devices/secrets",
+      "Check V3-S/V3-E applicability and sufficient recording, not merely successful blocking"
+    ],
+    "operational_firewall_or_GPIO_activation_claimed": false,
+    "global_JNI_interception_claimed": false,
+    "fallback_argv_complete": false,
+    "one_to_one_PID_correlation_established": false,
+    "active_isolation_probe_performed": false
+  },
+  "format": "KURA-THREAT-TIER-REGISTRY-01",
+  "technical_confirmation_completed": true,
+  "Study_Design_sha256": "0cac299ddd603ae22ddee90f77ebd0cc032b3aac51c71ac21685a63b6eb956ed",
+  "A2_sha256": "e60c18d76eca45d74dce5413bc3e589d3eb5c7e20b8db3269e34d6e5b5a2607c",
+  "evidence": {
+    "series_report": "/srv/kura/evidence/b0/60459293085378b8-5ba2974096f5941f/series-report.json",
+    "B0_report_sha256": [
+      "69fce67fac640e7b7ff9e560ce794af18dc5c60037da1edd9ef95926478abd49",
+      "f29f4e94f6d77afa708daeee3a7d13356199cb604417480b7cfb124735853ae2",
+      "4fbfe262159a0faa3888a4e3d673babd5a226e4ffaf1a42d0c6062ec6375b34f"
+    ],
+    "captured_and_current_container_checks": [
+      {
+        "b0_index": 1,
+        "stage": "target-platform",
+        "captured_controls_passed": true,
+        "current_inspection_matches": true
+      },
+      {
+        "b0_index": 1,
+        "stage": "core",
+        "captured_controls_passed": true,
+        "current_inspection_matches": true
+      },
+      {
+        "b0_index": 1,
+        "stage": "distribution",
+        "captured_controls_passed": true,
+        "current_inspection_matches": true
+      },
+      {
+        "b0_index": 2,
+        "stage": "target-platform",
+        "captured_controls_passed": true,
+        "current_inspection_matches": true
+      },
+      {
+        "b0_index": 2,
+        "stage": "core",
+        "captured_controls_passed": true,
+        "current_inspection_matches": true
+      },
+      {
+        "b0_index": 2,
+        "stage": "distribution",
+        "captured_controls_passed": true,
+        "current_inspection_matches": true
+      },
+      {
+        "b0_index": 3,
+        "stage": "target-platform",
+        "captured_controls_passed": true,
+        "current_inspection_matches": true
+      },
+      {
+        "b0_index": 3,
+        "stage": "core",
+        "captured_controls_passed": true,
+        "current_inspection_matches": true
+      },
+      {
+        "b0_index": 3,
+        "stage": "distribution",
+        "captured_controls_passed": true,
+        "current_inspection_matches": true
+      }
+    ],
+    "environment_final": "environment-final.json"
+  },
+  "limitations": "Fixed B0 report verdicts/XML/event/artifact audits are inherited from their pinned bytes; this collector rereads captured controls, effective container metadata, used tracked inputs and final environment. No new raw XML/event replay, active isolation test, globalJNI or candidate witness proof."
+}

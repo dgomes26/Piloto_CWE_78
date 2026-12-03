@@ -1,0 +1,36 @@
+{
+  "format": "KURA-B0-SEALED-01",
+  "approval": {
+    "format": "KURA-B0-APPROVAL-01",
+    "approved": true,
+    "approved_by": {
+      "name": "Marco Vieira",
+      "role": "PI"
+    },
+    "approved_at": "2026-10-30T16:24:21+00:00",
+    "external_registration": {
+      "reference": "https://osf.io/pe6fj",
+      "registered_at": "2026-10-30T16:23:55+00:00"
+    },
+    "environment_sha256": "60459293085378b85021fb26a8066b8ecd8c059175f6c440d15a01a9a2a11a0a",
+    "assets_sha256": "4ca872d109281361e176727274bc76e6b24090feb2c083e3049ac3466708c31e",
+    "document_sha256": {
+      "study_design": "0cac299ddd603ae22ddee90f77ebd0cc032b3aac51c71ac21685a63b6eb956ed",
+      "A2": "e60c18d76eca45d74dce5413bc3e589d3eb5c7e20b8db3269e34d6e5b5a2607c"
+    },
+    "scope_dispositions_approved": true,
+    "final_documents_registered": true,
+    "A1_candidate_sha256": "88641d56a661547165c651d29ad82b87b7cb09cf7c197362447574b96d78b48a"
+  },
+  "environment_sha256": "60459293085378b85021fb26a8066b8ecd8c059175f6c440d15a01a9a2a11a0a",
+  "assets_sha256": "4ca872d109281361e176727274bc76e6b24090feb2c083e3049ac3466708c31e",
+  "runner_package_content_sha256": "5d775bfac2bc52da241fd560a2d51b9487a4aa8680bed17576407633b1e370e4",
+  "document_sha256": {
+    "study_design": "0cac299ddd603ae22ddee90f77ebd0cc032b3aac51c71ac21685a63b6eb956ed",
+    "A2": "e60c18d76eca45d74dce5413bc3e589d3eb5c7e20b8db3269e34d6e5b5a2607c"
+  },
+  "A1_candidate_sha256": "88641d56a661547165c651d29ad82b87b7cb09cf7c197362447574b96d78b48a",
+  "A1_sha256": "6d00ab980f0135be49fa06eeb4a8ad700adfff763c64fa143017fd5656fa22a8",
+  "sealed_at": "2026-10-30T16:28:32.561454+00:00",
+  "approval_authentication": "User-supplied recorded PI disposition; no independent identity/signature or external registry verification by this script"
+}

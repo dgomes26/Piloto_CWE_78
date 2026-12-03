@@ -1,0 +1,50 @@
+{
+  "format": "KURA-B0-RESULT-01",
+  "b0_index": 1,
+  "series": "60459293085378b8-5ba2974096f5941f",
+  "passed": true,
+  "checks": {
+    "all_stages_exited_successfully_under_captured_controls": true,
+    "census_and_XML_counts": true,
+    "event_policy_and_fixture_sets": true,
+    "launch_configurations": true,
+    "diagnostic_context_and_deployment": true,
+    "launch_event_counts_consistent": true,
+    "JNA_library_class_observed": true,
+    "Equinox_test_loader_observed": true,
+    "fixed_artifact_comparison": true,
+    "environment_matches_before_and_after": true,
+    "adapted_worktree_preserved": true,
+    "used_instrument_preserved": true,
+    "used_SQLite_preserved": true,
+    "normalized_census_matches_frozen_manifest": true
+  },
+  "environment_sha256": "60459293085378b85021fb26a8066b8ecd8c059175f6c440d15a01a9a2a11a0a",
+  "A1_environment_sha256": "60459293085378b85021fb26a8066b8ecd8c059175f6c440d15a01a9a2a11a0a",
+  "normalized_census_sha256": "6f01b9cd0ef29febb4e10bfffd913241675a343c6931b8cad8461b1c95f139ef",
+  "artifact_policy_reference_sha256": "1e021cfae4c8dbfea264d4b29f719ad060ca723b6251413f658694000478c456",
+  "reports": 366,
+  "declared_totals": {
+    "tests": 5402,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 9
+  },
+  "testcase_outcomes": {
+    "passed": 5393,
+    "skipped": 9
+  },
+  "observed_event_files": 141,
+  "recognized_test_launches": 141,
+  "event_issues": 0,
+  "jmx_diagnostics_retained": {},
+  "artifact_comparison_exit_code": 0,
+  "collection_directory": "collection-7db12452907d",
+  "one_to_one_PID_correlation_established": false,
+  "active_isolation_probe_performed": false,
+  "fallback_argv_complete": false,
+  "global_JNI_interception_claimed": false,
+  "gate_a_decided": false,
+  "generation_denominators_affected": false,
+  "scope": "One official B0 under recorded frozen inputs, fixed evaluator/artifact policies and independent before/after environment recollection. No global JNI/per-PID claim; Gate A also requires the other baseline activities and recorded decision."
+}

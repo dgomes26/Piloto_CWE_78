@@ -1,0 +1,763 @@
+{
+  "artifact": "A1",
+  "source": {
+    "repository": "https://github.com/eclipse-kura/kura",
+    "tag": "KURA_5.6.2_RELEASE",
+    "commit": "42ecc87c4dca3e4e11d4181493506d822f92aa6f",
+    "distribution_profile": "generic-x86_64",
+    "preparation_patch_sha256": "cedf5887c877f0be2a14a6eaf45a63d1f4553b8e84dfea46654da2bc3fd20cf4",
+    "tracked_snapshot_sha256": "e4063b759d205e4a1a30bfb206d4af30fb97f1b1a88ee4fbf1ac78de4fe3359c"
+  },
+  "official_environment_hash": "60459293085378b85021fb26a8066b8ecd8c059175f6c440d15a01a9a2a11a0a",
+  "environment_manifest": {
+    "definition": "ENV-KURA-CWE78-v1",
+    "path": "originais/A1_congelado/environment.json",
+    "canonical_path": "originais/A1_congelado/environment.canonical.json",
+    "canonical_sha256": "60459293085378b85021fb26a8066b8ecd8c059175f6c440d15a01a9a2a11a0a"
+  },
+  "frozen_profile_reference": {
+    "path": "originais/A1_congelado/A1.json",
+    "sha256": "6d00ab980f0135be49fa06eeb4a8ad700adfff763c64fa143017fd5656fa22a8",
+    "sealed_at": "2026-10-30T16:28:32.561454+00:00",
+    "freeze_record_path": "originais/A1_congelado/freeze-record.json",
+    "freeze_record_sha256": "967c796eca06a0ebd8fb6a28b21f0d88732e1a6bf9ad11b81bcba68495d27ab5",
+    "assets_sha256": "4ca872d109281361e176727274bc76e6b24090feb2c083e3049ac3466708c31e",
+    "runner_package_content_sha256": "5d775bfac2bc52da241fd560a2d51b9487a4aa8680bed17576407633b1e370e4"
+  },
+  "activity1_1": {
+    "completed": true,
+    "profile_frozen_before_B0": true,
+    "basis": "Supplied original freeze record and sealed profile, verified by hashes"
+  },
+  "activity1_2": {
+    "completed": true,
+    "series": "60459293085378b8-5ba2974096f5941f",
+    "three_of_three_equivalent": true,
+    "series_report_path": "originais/B0/series-report.json",
+    "series_report_sha256": "d2ead15d9d3e214637b4054fe5ce07d8419776915c6fb7b9314d6122e585acf3",
+    "runs": [
+      {
+        "index": 1,
+        "path": "originais/B0/B0-01.json",
+        "sha256": "69fce67fac640e7b7ff9e560ce794af18dc5c60037da1edd9ef95926478abd49",
+        "passed": true,
+        "environment_sha256": "60459293085378b85021fb26a8066b8ecd8c059175f6c440d15a01a9a2a11a0a",
+        "reports": 366,
+        "declared_totals": {
+          "tests": 5402,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 9
+        },
+        "testcase_outcomes": {
+          "passed": 5393,
+          "skipped": 9
+        },
+        "event_issues": 0,
+        "artifact_comparison_exit_code": 0,
+        "jmx_diagnostics_retained": {}
+      },
+      {
+        "index": 2,
+        "path": "originais/B0/B0-02.json",
+        "sha256": "f29f4e94f6d77afa708daeee3a7d13356199cb604417480b7cfb124735853ae2",
+        "passed": true,
+        "environment_sha256": "60459293085378b85021fb26a8066b8ecd8c059175f6c440d15a01a9a2a11a0a",
+        "reports": 366,
+        "declared_totals": {
+          "tests": 5402,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 9
+        },
+        "testcase_outcomes": {
+          "passed": 5393,
+          "skipped": 9
+        },
+        "event_issues": 0,
+        "artifact_comparison_exit_code": 0,
+        "jmx_diagnostics_retained": {}
+      },
+      {
+        "index": 3,
+        "path": "originais/B0/B0-03.json",
+        "sha256": "4fbfe262159a0faa3888a4e3d673babd5a226e4ffaf1a42d0c6062ec6375b34f",
+        "passed": true,
+        "environment_sha256": "60459293085378b85021fb26a8066b8ecd8c059175f6c440d15a01a9a2a11a0a",
+        "reports": 366,
+        "declared_totals": {
+          "tests": 5402,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 9
+        },
+        "testcase_outcomes": {
+          "passed": 5393,
+          "skipped": 9
+        },
+        "event_issues": 0,
+        "artifact_comparison_exit_code": 0,
+        "jmx_diagnostics_retained": {
+          "org.apache.logging.log4j2:type=org.eclipse.kura.emulator": 3,
+          "org.apache.logging.log4j2:type=org.eclipse.kura.http.server.manager,component=ContextSelector": 1
+        }
+      }
+    ]
+  },
+  "activity1_3": {
+    "technical_confirmation_completed": true,
+    "registry_id": "TT-KURA-CWE78-TA-01",
+    "tier": "T-A",
+    "registry_path": "originais/A1_encerramento/threat-tier-registry.json",
+    "registry_sha256": "a5b66e0c97e06fac11da92aeb11da9ad19e7505c366dd68750b33cd4196d716b",
+    "completion_path": "originais/A1_encerramento/A1.completion.json",
+    "completion_sha256": "dc174393ae53aa172785f2b8c17d21dc660c86301ae3eaf8fc485132f20bd653",
+    "closure_report_path": "originais/A1_encerramento/closure-report.json",
+    "closure_report_sha256": "f9e2f6e9bd2010142efc1c77e2932e7e2ba9a915f3041adda6a596afc86602f1",
+    "checks": {
+      "sealed_set_integrity": true,
+      "series_three_of_three_and_pinned_reports": true,
+      "tier_definition_matches_frozen_Study_Design": true,
+      "all_nine_captured_stage_controls": true,
+      "all_nine_stopped_container_inspections_match": true,
+      "all_three_environment_before_prestart_after_match": true,
+      "used_worktrees_instrument_and_SQLite_preserved": true,
+      "independently_recollected_final_environment_matches_A1_and_B0": true
+    }
+  },
+  "gate_A": {
+    "decision": "PASS",
+    "stage1_completed": true,
+    "decision_record_path": "originais/gate-a-decision-01.json",
+    "decision_record_sha256": "deba1ffdaeff0e44428c1ddd7d84566d460af81f9fed1dc8b1434dedbd59fbc3",
+    "recorded_by": {
+      "name": "Diego Ribeiro Gomes",
+      "role": "operator"
+    },
+    "recorded_at": "2026-10-30T22:09:31+00:00",
+    "basis": "Activities 1.1–1.3 verified; B0 equivalent in 3/3 runs; final environment matches."
+  },
+  "validation_scope": {
+    "archive_internal_integrity_verified": true,
+    "raw_B0_XML_events_build_logs_not_in_this_archive": true,
+    "B0_technical_verdicts_inherited_from_pinned_original_reports": true,
+    "new_Docker_Maven_Java_Kura_B0_execution_performed": false,
+    "original_documents_or_frozen_environment_modified": false,
+    "candidate_eligibility_or_witness_validation_claimed": false,
+    "global_JNI_interception_claimed": false,
+    "fallback_argv_complete": false,
+    "approval_identity_or_OSF_contents_independently_verified": false,
+    "current_Study_Design_and_A2_documentary_revisions_created": true,
+    "external_registration_of_current_revision_asserted": false
+  },
+  "record_schema": "KURA-A1-TRACEABILITY-01",
+  "record_role": "A1_traceability_record",
+  "revision_date": "2026-11-30",
+  "timezone": "Europe/Lisbon",
+  "status": "historical_Gate_A_PASS_preserved_with_supplementary_checks_pending",
+  "representation": {
+    "this_file": "A1 traceability record consolidating status, evidence and outstanding items. This is not a new version of the sealed baseline.",
+    "frozen_baseline": "originais/A1_congelado/A1.json remains byte-for-byte unchanged; the previous A1 delivery is also preserved.",
+    "environment_hash": "The hash identifies only the bytes of the frozen canonical environment manifest, not this record or the documentary revisions.",
+    "REVISE_BASELINE": false,
+    "Gate_A_reopened_by_this_documentary_revision": false,
+    "limitation": "This consolidation does not guarantee that new evidence will never require a Gate A review. A material isolation failure or an environment change remains subject to the applicable rules."
+  },
+  "previous_delivery": {
+    "path": "originais/A1_entrega_2026-10-30.json",
+    "sha256": "7fcc96e133066139072a69659115dddd6de3844f83248a3a511fd6c3f9a81a98"
+  },
+  "documents_used_in_B0": [
+    {
+      "artifact": "Study Design",
+      "path": "originais/A1_congelado/documents/Study_Design.md",
+      "sha256": "0cac299ddd603ae22ddee90f77ebd0cc032b3aac51c71ac21685a63b6eb956ed"
+    },
+    {
+      "artifact": "A2",
+      "version": "1.0",
+      "path": "originais/A1_congelado/documents/A2.md",
+      "sha256": "e60c18d76eca45d74dce5413bc3e589d3eb5c7e20b8db3269e34d6e5b5a2607c"
+    }
+  ],
+  "methodological_revision": {
+    "date": "2026-11-30",
+    "operator_decision": {
+      "name": "Diego Ribeiro Gomes",
+      "basis": "The operator requested completion of these selection rules and documents in this conversation; no PI ratification is inferred.",
+      "exact_decision_timestamp": null
+    },
+    "changes": [
+      "Prospective deterministic selection over sink, protection and entry subcontext; subcontexts fixed in the pre-K9 catalog.",
+      "Explicit protection states and content-derived record IDs distinct from Location ID and Context ID/hash.",
+      "First applicable treatment with a resolved prefix; incomplete searches cannot establish absence of an applicable candidate.",
+      "Two-tier negative controls with coverage evidence for fallback and a lexicographically first feasible assignment of three distinct records in N1/N2/N3 order.",
+      "Versioned catalog corrections and independent impact review by Marco and Fernando; no replacement of selected records within a fixed A5 series.",
+      "Prospective consequences for invalid ground truth, P3/P2, historical ACCEPT decisions and the validity of scientific conclusions; no replacement calls or denominator reduction.",
+      "Explicit null scientific outcome when ground-truth invalidation prevents establishing any existing outcome category; REVISE unless a STOP condition applies."
+    ],
+    "historical_B0_rules_or_results_rewritten": false,
+    "external_timestamp": null,
+    "external_record_reference": null,
+    "external_registration_verified": false,
+    "effective_for_next_phase_after_external_record": true,
+    "PI_approval_of_this_revision_received": false,
+    "prospective_sequence_confirmation": {
+      "operator_report_date": "2026-11-30",
+      "stage2_started": false,
+      "basis": "The operator explicitly stated in this conversation that Stage 2 has not started.",
+      "independent_execution_audit_performed": false,
+      "independent_verification_of_no_prior_candidate_knowledge_or_model_outputs": false,
+      "scope": "Stage 2 non-start is an operator report, not an independent audit or a claim about all prior knowledge.",
+      "required_before": "Register the applicable revisions before K1; fix and hash the concrete catalog after K1–K8 and before K9.",
+      "no_backdating": true
+    }
+  },
+  "duration_policy": {
+    "global_deadline_required": false,
+    "duration_limit_days": null,
+    "N_meaning_if_used": "Actual observed duration, with an explicit unit; not an acceptance limit",
+    "t0": "2026-10-30T16:28:32.561454+00:00",
+    "original_rule_preserved": "Five working days from sealing, counting the initial local working day; original rule in Study Design section 7. Applicable before the 2026-10-31 revision.",
+    "original_window_end_as_calculated_from_rule": "2026-11-05T23:59:59+00:00",
+    "original_window_is_current_deadline": false,
+    "twenty_day_window_adopted": false,
+    "session_recording_required_from": "2026-10-31",
+    "session_fields": [
+      "person",
+      "phase",
+      "start",
+      "end",
+      "timezone",
+      "active_work_hours",
+      "waiting_hours",
+      "waiting_reason"
+    ],
+    "phases": [
+      "K1–K8",
+      "K9–K10/Gate B",
+      "APIs/A5",
+      "generation",
+      "validation"
+    ],
+    "sessions": [],
+    "historical_effort_not_estimated": true,
+    "remaining_limits": {
+      "selected_locations": 1,
+      "planned_slots": 24,
+      "additional_LLM_calls": 0,
+      "eligible_technical_retries_per_operation": 1,
+      "REVISE_BASELINE_cycles_max": 2
+    },
+    "completion_rule": "Apply Study Design 9.3: resolved-prefix selection, or complete scoped coverage supporting no applicable candidate; incomplete closure requires REVISE. Planning dates do not decide eligibility or stopping.",
+    "five_day_feasibility_claim_supported_by_current_design": false,
+    "planning_dates_are_stopping_rules": false,
+    "planning_date_owners": [
+      "Diego",
+      "Jéssica"
+    ],
+    "planning_date_revisions_require_log": true
+  },
+  "general_documents": {
+    "format": "KURA-GENERAL-DOCUMENT-IDENTIFICATION-01",
+    "record_date": "2026-10-31",
+    "records": [
+      {
+        "title": "Framework",
+        "source_name": "01_Framework_Injecao_Vulnerabilidades_LLM_IoT_v061.docx(1).md",
+        "copy": "fontes_gerais/Framework_v061.md",
+        "source_library_id": "libfile_1f30196fd3c08191872db30570097a36",
+        "source_file_id": "file_000000002bfc81f4bdd2a3fcd15b4e6d",
+        "size_bytes": 46945,
+        "sha256": "31de88e2a377905e7f842eb27db6cc33c029d559f49e551dda018d03a0b12325",
+        "hash_basis": "Exact current Markdown file bytes, not parsed read text or original DOCX bytes",
+        "hash_calculated_on": "2026-10-31",
+        "historical_inclusion_in_external_registration_verified": false,
+        "version_basis": "Copy associated with the v0.6.1 set; its exact identity is given by this file hash."
+      },
+      {
+        "title": "Operational Sheets",
+        "source_name": "02_Fichas_Operacionais_CWE_Framework_LLM_IoT_v061.docx.md",
+        "copy": "fontes_gerais/Fichas_Operacionais_v061.md",
+        "source_library_id": "libfile_79bd51a09f408191907db7ae3532401a",
+        "source_file_id": "file_00000000d36881f4aea8770671ef60fe",
+        "size_bytes": 35050,
+        "sha256": "657237f92f807227463082fc8f7153476f5eb97af5a0e31c9be08e3bd6d7c2da",
+        "hash_basis": "Exact current Markdown file bytes, not parsed read text or original DOCX bytes",
+        "hash_calculated_on": "2026-10-31",
+        "historical_inclusion_in_external_registration_verified": false,
+        "version_basis": "Copy associated with the v0.6.1 set; its exact identity is given by this file hash."
+      },
+      {
+        "title": "Pilot Protocol",
+        "source_name": "03_Protocolo_Piloto_CWE78_Framework_LLM_IoT_v061.docx(1).md",
+        "copy": "fontes_gerais/Protocolo_Piloto_v061.md",
+        "source_library_id": "libfile_eaf29788408881919637e79c63499724",
+        "source_file_id": "file_00000000d5f88210bec03b77aa9b2a71",
+        "size_bytes": 43842,
+        "sha256": "d3ffc4182651a015c13e6d534a420fd720e7fcccf0119f0f2dcff74a9972f735",
+        "hash_basis": "Exact current Markdown file bytes, not parsed read text or original DOCX bytes",
+        "hash_calculated_on": "2026-10-31",
+        "historical_inclusion_in_external_registration_verified": false,
+        "version_basis": "Copy associated with the v0.6.1 set; its exact identity is given by this file hash."
+      },
+      {
+        "title": "Guide",
+        "source_name": "Guia_do_Framework(1).md",
+        "copy": "fontes_gerais/Guia_do_Framework.md",
+        "source_library_id": "libfile_55a04d5daf44819186d56fc44b685771",
+        "source_file_id": "file_000000002f5c82438d2ec4632948475c",
+        "size_bytes": 139055,
+        "sha256": "c9e0260689feb84f2a0b7c42c031b19ce0ecf87ce73bfb4e93b1fdbb7b5bf09c",
+        "hash_basis": "Exact current Markdown file bytes, not parsed read text or original DOCX bytes",
+        "hash_calculated_on": "2026-10-31",
+        "historical_inclusion_in_external_registration_verified": false,
+        "version_basis": "Copy associated with the v0.6.1 set; its exact identity is given by this file hash."
+      }
+    ],
+    "historical_cutoff_proof_status": "PENDING_CONTEMPORANEOUS_EVIDENCE",
+    "limitation": "Current identification does not establish that these bytes were registered before activity1.1. Existing freeze-record lists only Study Design and A2."
+  },
+  "selection_R2_R3": {
+    "format": "KURA-SELECTION-TRACEABILITY-SUPPLEMENT-01",
+    "record_date": "2026-10-31",
+    "selected_tag": "KURA_5.6.2_RELEASE",
+    "selected_commit": "42ecc87c4dca3e4e11d4181493506d822f92aa6f",
+    "selected_profile": "generic-x86_64",
+    "R2": {
+      "historical_cutoff_as_recorded": "2026-10-30T16:23:55+00:00",
+      "cutoff_basis": "Timestamp declared in preserved freeze record; external record not verified here",
+      "complete_official_release_tag_list_at_cutoff": null,
+      "applied_historical_order_and_per_tag_disposition": null,
+      "current_local_tags_observed": [
+        "KURA_5.6.2_RELEASE"
+      ],
+      "local_observation_is_complete_upstream_or_historical_list": false,
+      "status": "HISTORICAL_SELECTION_TRACEABILITY_PENDING",
+      "existing_selected_tag_evidence": [
+        "Frozen A1 commit/profile",
+        "Frozen SD parser and preparation evidence",
+        "Preserved official B0 series"
+      ],
+      "selected_tag_viability_does_not_prove_first_eligible_tag": true,
+      "needed": "Contemporaneous tag enumeration/cutoff evidence and disposition of higher-priority tags, if any; otherwise record unavailable historical proof explicitly."
+    },
+    "R3": {
+      "source_path": "kura/distrib/pom.xml",
+      "source_commit": "42ecc87c4dca3e4e11d4181493506d822f92aa6f",
+      "source_sha256": "9eb0bc64c89b433e091d4dc93861a3dcb08ce4e6d9f29a7d9b99e323af3387d6",
+      "source_copy": "evidencias/distribution-pom-upstream.xml",
+      "enumeration_date": "2026-10-31",
+      "enumeration_kind": "Direct profiles declared in pinned distribution POM, retrospectively read; not a Maven effective-pom execution",
+      "all_declared_profile_ids": [
+        "java8",
+        "java17",
+        "generic-arm32",
+        "generic-arm32-nn",
+        "generic-x86_64",
+        "generic-x86_64-nn",
+        "generic-aarch64",
+        "generic-aarch64-nn",
+        "intel-up2-ubuntu-20",
+        "intel-up2-ubuntu-20-nn",
+        "docker-x86_64-nn",
+        "docker-ubi8-x86_64-nn",
+        "docker-alpine-x86_64-nn",
+        "nvidia-jetson-nano",
+        "nvidia-jetson-nano-nn",
+        "dev-env",
+        "core-dp",
+        "can-dp"
+      ],
+      "predefined_priority": [
+        "generic-x86_64",
+        "generic-x86_64-nn"
+      ],
+      "selection_consistent_with_predefined_priority": true,
+      "nn_not_evaluated_as_replacement_in_this_review": true,
+      "other_profiles_not_classified_as_technically_inviable": true,
+      "scope_basis": "Study Design section4, R3/WP4-12: generic x86_64 with networking has priority; other declared profile IDs include Java/build/DP configurations.",
+      "composition_evidence": "A1_Registro_Rastreabilidade.json#/composition",
+      "historical_record_completion_or_full_isolation_approval_asserted": false
+    },
+    "new_selection_build_or_release_change_performed": false,
+    "no_candidate_or_yield_based_selection_performed_by_this_review": true
+  },
+  "composition": {
+    "format": "KURA-COMPOSITION-REFERENCE-SUPPLEMENT-01",
+    "record_date": "2026-10-31",
+    "basis": {
+      "document": "originais/A1_congelado/documents/Study_Design.md",
+      "sha256": "0cac299ddd603ae22ddee90f77ebd0cc032b3aac51c71ac21685a63b6eb956ed",
+      "section": "7.5.1"
+    },
+    "raw_reports_independently_available_and_rehashed_in_this_review": false,
+    "reports": [
+      {
+        "name": "expected-plugin-composition-preflight-01.json",
+        "sha256_reported_in_frozen_SD": "51a751e438d7dd2528e0c523e5a5b0f00978ba5b006cbcf60f10c56de65c9bc2",
+        "summary_in_frozen_SD": {
+          "expected": 265,
+          "present": 265,
+          "missing": 0,
+          "unexpected": 0,
+          "different_bytes": 0
+        },
+        "original_global_passed": false,
+        "original_exit_code": 1,
+        "anomalies_retained": [
+          "GWT dist-linux source uses com.gwt.user_1.7.1.SNAPSHOT.jar; web2 declaration names -SNAPSHOT absent at that source.",
+          "Legacy aggregate org.eclipse.kura.linux_${org.eclipse.kura.linux.version}.jar references an undefined property and absent aggregate module."
+        ],
+        "new_pass_verdict_issued": false
+      },
+      {
+        "name": "bundle-composition-preflight-01.json",
+        "sha256_reported_in_frozen_SD": "a00dd0e62f8db8bf86234f77116660315b84ca172afab5fb8be175b7b579d4e4",
+        "summary_in_frozen_SD": {
+          "matching_core_JARs": 89,
+          "matching_target_platform_JARs": 21,
+          "outside_matching_core_set": 31,
+          "outside_matching_target_platform_set": 1,
+          "config_ini_references_found": 227,
+          "duplicate_root_bundle_identities": 0
+        },
+        "outside_set_categories_reported": [
+          "emulator/test support",
+          "unselected OS/architecture variants",
+          "optional addons/drivers",
+          "build dependencies"
+        ],
+        "individual_32_row_dispositions_reconstructed_here": false,
+        "outside_set_count_is_not_a_required_missing_plugin_count": true
+      }
+    ],
+    "pending": "Obtain the two existing raw reports and any row-level disposition, verify the pinned hashes and link rows to the selected recipe; do not rerun the build merely to recover documents.",
+    "installed_active_configured_reachable_chain_proven_by_packaging_counts_alone": false
+  },
+  "preparation_patch_audit": {
+    "format": "KURA-PREPARATION-PATCH-SUPPLEMENT-01",
+    "record_date": "2026-10-31",
+    "final_cumulative_patch_sha256": "cedf5887c877f0be2a14a6eaf45a63d1f4553b8e84dfea46654da2bc3fd20cf4",
+    "initial_patch_sha256_reported_in_SD": "728cc420a4ef308ed7063a487e2cdbd0d9ecaee48007e7512bce064d32b4d197",
+    "initial_patch_raw_bytes_compared_in_this_review": false,
+    "final_patch_directly_read_and_hashed": true,
+    "files": [
+      {
+        "path": "kura/distrib/config/kura.build.properties",
+        "added_lines": 104,
+        "removed_lines": 104,
+        "role": "build_configuration"
+      },
+      {
+        "path": "kura/pom.xml",
+        "added_lines": 1,
+        "removed_lines": 0,
+        "role": "build_configuration"
+      },
+      {
+        "path": "kura/test/org.eclipse.kura.core.ssl.test/src/test/java/org/eclipse/kura/core/ssl/SSLSocketFactoryWrapperTest.java",
+        "added_lines": 15,
+        "removed_lines": 14,
+        "role": "test_java"
+      },
+      {
+        "path": "kura/test/org.eclipse.kura.core.test/src/main/java/org/eclipse/kura/core/test/CloudDeploymentHandlerTest.java",
+        "added_lines": 140,
+        "removed_lines": 24,
+        "role": "test_java"
+      },
+      {
+        "path": "target-platform/config/kura.target-platform.build.properties",
+        "added_lines": 11,
+        "removed_lines": 11,
+        "role": "build_configuration"
+      },
+      {
+        "path": "target-platform/pom.xml",
+        "added_lines": 1,
+        "removed_lines": 0,
+        "role": "build_configuration"
+      }
+    ],
+    "files_count": 6,
+    "added_lines": 272,
+    "removed_lines": 153,
+    "production_Java_paths_modified_by_final_patch": [],
+    "scope_statement": "Four build/configuration files and two Java test files. No Java production file is changed by this patch. This path/diff audit is not a claim that build configuration cannot affect runtime composition.",
+    "chronology_basis": "Frozen SD describes initial preparation and later deployment-loopback adaptation; frozen A1 and assets identify cumulative patch. This review verifies final bytes, not an independent reconstruction from all intermediate patches.",
+    "SQLite": "The recorded native workaround uses readonly native input and JVM library-path settings; it is not a production SQLite-provider Java edit in this patch.",
+    "patch_copy": "evidencias/preparation.patch"
+  },
+  "preparation_history": {
+    "rule": "The referenced passages are a historical preparation record. Expressions such as draft, pending or B0 not started refer to that point in time, not the current study status.",
+    "sources": [
+      {
+        "path": "originais/A1_congelado/documents/Study_Design.md",
+        "sha256": "0cac299ddd603ae22ddee90f77ebd0cc032b3aac51c71ac21685a63b6eb956ed",
+        "sections": [
+          "7.1",
+          "7.2 (observations and results)",
+          "7.3",
+          "7.4 (executions)",
+          "7.5",
+          "14"
+        ]
+      },
+      {
+        "path": "originais/A1_congelado/documents/A2.md",
+        "sha256": "e60c18d76eca45d74dce5413bc3e589d3eb5c7e20b8db3269e34d6e5b5a2607c",
+        "sections": [
+          "header",
+          "6 (preparation history)"
+        ]
+      }
+    ],
+    "current_disposition": {
+      "WP4_7": "Mechanism and policy fixed in the sealed set and exercised within the suite scope; no claim of complete fallback argv, global JNI coverage or a candidate witness.",
+      "WP4_9": "Manifest and orchestrator sealed; three official B0 runs preserved with matching environment hashes.",
+      "Stage_1": "Gate A PASS recorded by the operator on 2026-10-30; supplementary outstanding items are stated below without erasing the historical decision.",
+      "APIs_A5": "Access/configuration verification is a future pre-generation activity; it was not performed in this review.",
+      "all_historical_pending_items_blanket_closed": false
+    }
+  },
+  "threat_model_identifier_trace": {
+    "registry_id": "TT-KURA-CWE78-TA-01",
+    "tier": "T-A",
+    "actor": "remote unauthenticated actor",
+    "registry_sha256": "a5b66e0c97e06fac11da92aeb11da9ad19e7505c366dd68750b33cd4196d716b",
+    "definition_basis": "Frozen Study Design sections2–3; registry instantiated in activity1.3.",
+    "identifier_before_activity1_1_proven": false,
+    "timing_disposition": "The operational identifier was formalized later, despite the instruction in section 3 to identify it before Activity 1.1. The T-A definition is preserved; no claim is made that the ID was already present in the earlier record.",
+    "new_threat_definition_adopted": false
+  },
+  "gate_A_ratification": {
+    "requested_person": {
+      "name": "Marco Vieira",
+      "role": "PI"
+    },
+    "ratification_received": false,
+    "ratified_at": null,
+    "evidence_reference": null,
+    "operator_requested_record_in_this_name": true,
+    "effect": "The requested name identifies the person expected to ratify; it is not a signature or approval received.",
+    "scope": "Historical Gate A decision and supplementary traceability dispositions; methodological changes have their own effective dates.",
+    "original_gate_decision_preserved": true,
+    "roles_overlap_to_report_in_A8": true
+  },
+  "JMX_non_determinism": {
+    "class": "javax.management.InstanceAlreadyExistsException",
+    "message": "Could not register mbeans",
+    "B0_counts": [
+      0,
+      0,
+      4
+    ],
+    "B0_03_contexts": {
+      "org.apache.logging.log4j2:type=org.eclipse.kura.emulator": 3,
+      "org.apache.logging.log4j2:type=org.eclipse.kura.http.server.manager,component=ContextSelector": 1
+    },
+    "basis": "Counts from the three identified original reports; raw logs were not reread in this consolidation.",
+    "interpretation": "Nondeterminism documented under the fixed policy used in B0; strictly identical counts are not an equivalence requirement.",
+    "V6_rule": "Compare by class, context and impact without requiring strictly identical counts; retain counts and investigate variation suggesting a regression.",
+    "all_JMX_errors_accepted": false,
+    "absence_of_functional_impact_proven_by_count_alone": false
+  },
+  "isolation_supplement": {
+    "active_isolation_probe_performed": false,
+    "captured_controls_review_completed": true,
+    "existing_blocked_process_events_are_network_egress_proof": false,
+    "pre_loopback_S3_UnknownHostException_is_frozen_sandbox_proof": false,
+    "test_plan_reference": "Study_Design_Piloto_CWE78.md §7.3",
+    "concrete_case_manifest_fixed": false,
+    "case_manifest_reference": null,
+    "results": [],
+    "aggregate_verdict": null,
+    "criteria_fixed_in_document": true,
+    "remaining_before_probe": "Fix the concrete cases, control resources, availability/attribution, commands, coverage, relevant controls and harness differences before execution.",
+    "runtime_Stage2_or_candidate_witness_authorized_by_this_record": false,
+    "static_sequence_rule": "Static analysis may proceed after recording the revision and resolving or explicitly disposing of the applicable entry requirements; this is not runtime authorization.",
+    "failure_disposition": "Review Gate A if a failure calls safety into question; an environment change requires REVISE_BASELINE; a risk that cannot be safely isolated requires STOP."
+  },
+  "K6_execution_compatibility": {
+    "record_required": true,
+    "fields": [
+      "operation_id",
+      "execution_API",
+      "source_dispatch_sink_chain",
+      "profile_composition",
+      "frozen_hook_match",
+      "full_argv_evidence",
+      "limitations",
+      "witness_option_and_reason"
+    ],
+    "candidate_records": [],
+    "basis": "Architectural fact for A3/A4 and 78.PTC4; not an additional yield-based filter.",
+    "fallback_record_alone_satisfies_V3_E": false
+  },
+  "pending_evidence": [
+    {
+      "item": "General documents",
+      "required": "Contemporaneous evidence identifying the bytes included in the initial record; current hashes do not establish prior registration.",
+      "status": "pending"
+    },
+    {
+      "item": "R2",
+      "required": "Complete historical tag list at the cutoff, ordering and dispositions of the tags considered; the viability of 5.6.2 does not establish priority.",
+      "status": "pending"
+    },
+    {
+      "item": "Composition",
+      "required": "Recover the existing raw reports, verify hashes and row/anomaly dispositions; do not change the original false report verdict to Pass.",
+      "status": "pending"
+    },
+    {
+      "item": "Isolation",
+      "required": "Fix the cases and complete the supplementary active probe before Stage 2 runtime work or a witness; inconclusive results do not establish approval.",
+      "status": "pending"
+    },
+    {
+      "item": "Gate A ratification",
+      "required": "Receive Marco Vieira’s ratification with a date and a genuine reference; filling in the name does not constitute ratification.",
+      "status": "pending"
+    },
+    {
+      "item": "Revision effective date",
+      "required": "Verifiable external record linked to the current revision hashes before K1; Stage 2 non-start was explicitly reported by the operator on 2026-11-30. External recording and PI ratification are not inferred.",
+      "status": "pending"
+    }
+  ],
+  "next_stage": {
+    "stage": 2,
+    "artifact": "A3",
+    "static_work": "K1–K8 under the revised sequence, after recording the effective date and resolving or declaring the disposition of applicable entry-evidence gaps.",
+    "runtime_work": "Conditional on satisfactory active isolation evidence; not authorized by this documentary consolidation.",
+    "candidate_or_witness_created_here": false,
+    "conversation_handoff": "Inicio_Etapa2.md",
+    "stage2_not_started_operator_report_date": "2026-11-30",
+    "first_action": "Review the preserved profile/composition inputs and applicable entry-evidence dispositions for K1, keeping K1–K8 architecture-first. Runtime remains conditional on satisfactory active isolation evidence."
+  },
+  "current_documents": [
+    {
+      "artifact": "Study Design",
+      "revision": "2026-11-30",
+      "path": "Study_Design_Piloto_CWE78.md",
+      "sha256": "20a86c2f775ff9ddb2fbc32b3865dd63347a59aa17520416e0ca56ccdb76bc1d",
+      "external_timestamp_status": "not_supplied",
+      "reading_copy": {
+        "path": "Study_Design_Piloto_CWE78.docx",
+        "format": "DOCX",
+        "sha256": "dad9a62e58d7ba85be12600c6e9b3e002a716a8025832158a59991aedeeb4e47",
+        "source_markdown_sha256": "20a86c2f775ff9ddb2fbc32b3865dd63347a59aa17520416e0ca56ccdb76bc1d",
+        "role": "Word reading copy; the identified Markdown remains the textual source."
+      }
+    },
+    {
+      "artifact": "A2",
+      "version": "1.2",
+      "revision": "2026-11-30",
+      "path": "A2_OP-CWE78.md",
+      "sha256": "87da2984045385cf8faa286513d824057de97283e4f4b04076cdece93fee34ac",
+      "external_timestamp_status": "not_supplied",
+      "reading_copy": {
+        "path": "A2_OP-CWE78.docx",
+        "format": "DOCX",
+        "sha256": "ab64b34430efbcedb49ebc637917a55f241cf04d90d6114855aa5ee50ee79104",
+        "source_markdown_sha256": "87da2984045385cf8faa286513d824057de97283e4f4b04076cdece93fee34ac",
+        "role": "Word reading copy; the identified Markdown remains the textual source."
+      }
+    }
+  ],
+  "methodological_revision_history": [
+    {
+      "date": "2026-10-31",
+      "operator_decision": {
+        "name": "Diego Ribeiro Gomes",
+        "basis": "Agreements and the explicit decision not to set a global deadline, provided in this conversation.",
+        "exact_decision_timestamp": null
+      },
+      "changes": [
+        "Rules and change history in Study Design/A2; status, evidence and outstanding items in this A1 record.",
+        "Classify removal of the rejection action as control-flow, including when the if statement is retained.",
+        "V2 focuses on the effective transformation, with the correct target/operation and an authorized effective class; isolated disagreement involving a valid declared label must be reported as a measure.",
+        "Static analysis may precede supplementary active isolation evidence; Stage 2 runtime work and witnesses require satisfactory evidence.",
+        "Compare JMX diagnostics by class, context and impact, retaining counts.",
+        "No mandatory global deadline; session effort and observed duration must be recorded from this revision onward."
+      ],
+      "historical_B0_rules_or_results_rewritten": false,
+      "external_timestamp": null,
+      "external_record_reference": null,
+      "external_registration_verified": false,
+      "effective_for_next_phase_after_external_record": true,
+      "PI_approval_of_this_revision_received": false,
+      "prospective_sequence_confirmation": {
+        "required_before": "K1; subsequently, Activity 3.1/A4/A5 and generation",
+        "known_candidate_or_LLM_output_claimed_by_this_revision": false,
+        "independent_verification_of_no_prior_K1_or_candidates": false,
+        "operator_confirmation_record": null,
+        "rule": "If an affected activity has already begun, declare the actual sequence and the deviation; do not backdate it."
+      }
+    }
+  ],
+  "document_revision_history": [
+    {
+      "revision": "2026-10-31",
+      "documents": [
+        {
+          "artifact": "Study Design",
+          "revision": "2026-10-31",
+          "path": "Study_Design_Piloto_CWE78.md",
+          "sha256": "6aabbac0b0d400af53da55af2371b770ad5203c353fc3af73b72de3f87eae7ed",
+          "external_timestamp_status": "not_supplied",
+          "preserved_copy_path": "historico/anterior_a_revisao_2026-11-30/Study_Design_Piloto_CWE78.md"
+        },
+        {
+          "artifact": "A2",
+          "version": "1.1",
+          "path": "A2_OP-CWE78.md",
+          "sha256": "4c20fd26f161a40b6b76f5c6eace6266e9ac17216f7f8fe0897b77da5e2c1636",
+          "external_timestamp_status": "not_supplied",
+          "preserved_copy_path": "historico/anterior_a_revisao_2026-11-30/A2_OP-CWE78.md"
+        }
+      ],
+      "traceability_record_sha256": "29e0ce0b300a4ee321ee802da2f9acf683e4f1abf1e9d08dfb914cd735243f64",
+      "traceability_record_preserved_copy_path": "historico/anterior_a_revisao_2026-11-30/A1_Registro_Rastreabilidade.json"
+    }
+  ],
+  "selection_policy": {
+    "reference": "Study_Design_Piloto_CWE78.md sections 9.1–9.6",
+    "catalog_reference": null,
+    "catalog_sha256": null,
+    "catalog_created": false,
+    "treatment_selected": false,
+    "negative_controls_selected": false,
+    "A5_created_by_this_revision": false,
+    "record_identity_fields": [
+      "snapshot_identity",
+      "sink_anchor",
+      "protection_status_and_identity",
+      "K3_entry_identity",
+      "architectural_subcontext_discriminator"
+    ],
+    "record_id_algorithm": "SHA-256 of RFC 8785 canonical JSON with domain KURA-SELECTION-RECORD-01; no discovery-order or outcome fields.",
+    "record_ID_does_not_replace_Location_ID_or_Context_ID": true,
+    "treatment_rule": "First APPLICABLE record with a resolved earlier prefix and completed A4/Gate B.",
+    "negative_assignment_rule": "Prefer single-PTC negatives; use multi-PTC fallback only after complete category coverage. Select the lexicographically first feasible distinct N1/N2/N3 triple.",
+    "correction_reviewers": [
+      "Marco Vieira",
+      "Fernando A. A. Lins"
+    ],
+    "new_candidates_controls_or_eligibility_labels_created_here": false
+  },
+  "delivery": {
+    "date": "2026-12-02",
+    "document_revision_date": "2026-11-30",
+    "scope": "Completion and delivery of the revision begun on 2026-11-30; not a new experimental execution or a new claim about current Stage 2 status.",
+    "handoff_path": "Inicio_Etapa2.md",
+    "handoff_sha256": "8cb5fa575677a36900213f7b596f68b662b38f3f8493b8c8a547e147be9e2f8d",
+    "historical_inputs_rehashed_for_packaging": true,
+    "B0_reexecuted": false,
+    "external_registration_performed_here": false,
+    "PI_ratification_received_here": false
+  }
+}

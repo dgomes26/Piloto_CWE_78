@@ -1,0 +1,17 @@
+{
+  "format": "KURA-B0-SERIES-01",
+  "b0_indexes": [
+    1,
+    2,
+    3
+  ],
+  "three_of_three_equivalent": true,
+  "report_sha256": [
+    "69fce67fac640e7b7ff9e560ce794af18dc5c60037da1edd9ef95926478abd49",
+    "f29f4e94f6d77afa708daeee3a7d13356199cb604417480b7cfb124735853ae2",
+    "4fbfe262159a0faa3888a4e3d673babd5a226e4ffaf1a42d0c6062ec6375b34f"
+  ],
+  "environment_sha256": "60459293085378b85021fb26a8066b8ecd8c059175f6c440d15a01a9a2a11a0a",
+  "gate_a_decided": false,
+  "note": "Technical 3/3 criterion only. Does not infer activity1.3/threat-tier registry completion or a Gate A approval."
+}

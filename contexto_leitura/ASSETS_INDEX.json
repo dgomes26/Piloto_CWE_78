@@ -1,0 +1,191 @@
+{
+  "format": "KURA-ASSETS-READING-INDEX-01",
+  "created_on": "2026-12-03",
+  "role": "Derived reading aid only; not a replacement for frozen evidence, an execution input or a new A1.",
+  "source_archive": {
+    "name": "Documentos_Piloto_CWE78_2026-12-02.zip",
+    "sha256": "15d7e461f75a75065b879d561fee3e8dd826952195578e6242bdb16e8ffd1620",
+    "repository_URL_or_commit_not_supplied": true,
+    "GitHub_copy_independently_verified": false
+  },
+  "official_environment_sha256": "60459293085378b85021fb26a8066b8ecd8c059175f6c440d15a01a9a2a11a0a",
+  "assets_count": 15,
+  "assets_total_bytes": 58985561,
+  "all_assets_excluded_from_this_reading_copy": true,
+  "summaries": {
+    "artifact_policy": {
+      "format": "kura-artifact-comparator-01",
+      "scope": "Initial-install generic-x86_64 ZIP and DEB only; upgrader excluded",
+      "reference_sha256_as_recorded": "1e021cfae4c8dbfea264d4b29f719ad060ca723b6251413f658694000478c456",
+      "normalization_rule_count": 109,
+      "normalization_rule_kinds": {
+        "bnd": 21,
+        "bundle-version": 82,
+        "date-comment": 6
+      },
+      "zip_reference_content_entries": 72975,
+      "zip_reference_metadata_entries": 80063,
+      "full_reference_and_rules_not_embedded": true
+    },
+    "java_inventory": {
+      "counts_as_recorded": {
+        "all": 3003,
+        "excluded": 822,
+        "included": 2181
+      },
+      "per_file_records_not_embedded": true
+    },
+    "parser_report": {
+      "counts_as_recorded": {
+        "excluded_not_parsed": 822,
+        "inventoried": 3003,
+        "parsed": 2181
+      },
+      "summary_as_recorded": {
+        "ERROR_nodes": 0,
+        "MISSING_nodes": 0,
+        "ROOT_HAS_ERROR_WITHOUT_LOCAL_DIAGNOSTIC_nodes": 0,
+        "parsed_ok": 2181,
+        "parser_or_input_failures": 0,
+        "syntax_error_files": 0
+      },
+      "syntax_criterion_met_as_recorded": true,
+      "per_file_records_not_embedded": true
+    },
+    "test_census": {
+      "declared_totals_as_recorded": {
+        "errors": 0,
+        "failures": 0,
+        "skipped": 9,
+        "tests": 5402
+      },
+      "testcase_outcomes_as_recorded": {
+        "passed": 5393,
+        "skipped": 9
+      },
+      "report_count": 366,
+      "per_test_records_not_embedded": true
+    },
+    "reference_cache": {
+      "entries": 11583,
+      "per_file_records_not_embedded": true
+    },
+    "tracked_source_snapshot": {
+      "entries": 5926,
+      "per_file_records_not_embedded": true
+    }
+  },
+  "assets": [
+    {
+      "path_in_full_archive": "originais/A1_congelado/assets/artifact-policy.json",
+      "bytes": 50549046,
+      "sha256": "afa6b1057d969dd8baa86b151bf7d0e49d43dc999665706326025bbaf3a1c783",
+      "purpose": "Detailed frozen artifact-comparison reference and normalization rules.",
+      "when_full_bytes_are_needed": "Full file required for executing or independently replaying the artifact comparator; use Study Design 7.2 for methodological reading."
+    },
+    {
+      "path_in_full_archive": "originais/A1_congelado/assets/inputs/native/libsqlitejdbc.so",
+      "bytes": 1009152,
+      "sha256": "666f60b90fc80dd4e384d7f67e367ae7e4e2c512e477a9303831a66c95868ec1",
+      "purpose": "Frozen native SQLite shared library.",
+      "when_full_bytes_are_needed": "Exact bytes required for configured SQLite executions and native-input verification."
+    },
+    {
+      "path_in_full_archive": "originais/A1_congelado/assets/instrument/boundary-agent.jar",
+      "bytes": 12663,
+      "sha256": "b764b2968aa0b07a91269f930de4b96a1d3b510026ea15d8585478982581de31",
+      "purpose": "Frozen boundary instrumentation binary.",
+      "when_full_bytes_are_needed": "Exact bytes required for configured executions and binary-integrity verification."
+    },
+    {
+      "path_in_full_archive": "originais/A1_congelado/assets/instrument/jacocoagent.jar",
+      "bytes": 292790,
+      "sha256": "67de51e9ca1db044f3a3d10613518befb02e8eee1015f2ff6d56cfb9d4506546",
+      "purpose": "Frozen JaCoCo instrumentation binary.",
+      "when_full_bytes_are_needed": "Exact bytes required for configured executions and binary-integrity verification."
+    },
+    {
+      "path_in_full_archive": "originais/A1_congelado/assets/instrument/launcher.bin",
+      "bytes": 1551,
+      "sha256": "71d2a24ffb5128b0e3b36a9284379d579f27ce94537ca4acf867767836e9832a",
+      "purpose": "Frozen launcher replacement input.",
+      "when_full_bytes_are_needed": "Exact bytes required by the frozen instrumentation setup."
+    },
+    {
+      "path_in_full_archive": "originais/A1_congelado/assets/instrument/safe.bin",
+      "bytes": 5865,
+      "sha256": "3ec9297c7c9e13a623d29d6ddc8dd29c3cfb755540e9aa77da6baca2a4356bbe",
+      "purpose": "Frozen SafeProcess replacement input.",
+      "when_full_bytes_are_needed": "Exact bytes required by the frozen instrumentation setup."
+    },
+    {
+      "path_in_full_archive": "originais/A1_congelado/assets/instrument/targets.properties",
+      "bytes": 400,
+      "sha256": "a0937d4f3611924ab38af2e0396147c14938a9c4f730e437246b3b5b3d7f9d8a",
+      "purpose": "Frozen instrumentation-target configuration.",
+      "when_full_bytes_are_needed": "Read when auditing target mappings; exact bytes required by the frozen execution setup."
+    },
+    {
+      "path_in_full_archive": "originais/A1_congelado/assets/java-inventory.json",
+      "bytes": 1213145,
+      "sha256": "c61bfca1304bd4788e28289312582240b0964d98b0a11a7ee3a4d1fef7b3411f",
+      "purpose": "Per-file Java inclusion/exclusion inventory.",
+      "when_full_bytes_are_needed": "Retrieve selected records for file coverage work; full inventory needed to audit coverage completely."
+    },
+    {
+      "path_in_full_archive": "originais/A1_congelado/assets/parser-report.json",
+      "bytes": 664153,
+      "sha256": "e32e0cbf0b58c452d7691c7800291efdd2c3f984e43d3a68ea02c5b282268297",
+      "purpose": "Per-file parsing evidence.",
+      "when_full_bytes_are_needed": "Retrieve relevant file records for diagnosis; full file needed for an independent complete parsing audit."
+    },
+    {
+      "path_in_full_archive": "originais/A1_congelado/assets/preparation.patch",
+      "bytes": 29423,
+      "sha256": "cedf5887c877f0be2a14a6eaf45a63d1f4553b8e84dfea46654da2bc3fd20cf4",
+      "purpose": "Exact preparation patch.",
+      "when_full_bytes_are_needed": "Read when reviewing preparation changes or reconstructing the adapted baseline."
+    },
+    {
+      "path_in_full_archive": "originais/A1_congelado/assets/raw-census.json",
+      "bytes": 1534271,
+      "sha256": "7bf5e8bdf36678bfe39b1015439c55ae5a79020f2a991267805f9925bbad6ac5",
+      "purpose": "Per-report/per-test reference census.",
+      "when_full_bytes_are_needed": "Full census needed to reproduce nominal-test comparison; top-level counts are sufficient only for orientation."
+    },
+    {
+      "path_in_full_archive": "originais/A1_congelado/assets/reference-cache-content.json",
+      "bytes": 2302848,
+      "sha256": "6b83bbe7dc5248121ce016635fca9fcd1caf2e5aa6f6d88c827df29a4a003508",
+      "purpose": "Per-file reference Maven-cache content inventory.",
+      "when_full_bytes_are_needed": "Full inventory needed for complete cache-integrity comparison."
+    },
+    {
+      "path_in_full_archive": "originais/A1_congelado/assets/source-snapshot.json",
+      "bytes": 1361889,
+      "sha256": "723242bfd6934f7bd1adb61bc1a47f7183e77c5ae514d2ee4cf347fb451b1237",
+      "purpose": "Per-file tracked source snapshot identity.",
+      "when_full_bytes_are_needed": "Full inventory needed for complete snapshot-integrity comparison; retrieve relevant entries for a scoped check."
+    },
+    {
+      "path_in_full_archive": "originais/A1_congelado/assets/stage-specifications.json",
+      "bytes": 6995,
+      "sha256": "3cc5d933cf5e854ecdf26e47408b001863e0039d15ad9ce954a18b8c17aa7931",
+      "purpose": "Captured stage specifications.",
+      "when_full_bytes_are_needed": "Read for the declared commands, arguments and stage configuration; these do not prove active isolation on their own."
+    },
+    {
+      "path_in_full_archive": "originais/A1_congelado/assets/toolchain-proof.txt",
+      "bytes": 1370,
+      "sha256": "41e281434c5831b55820b8e8b83bfd741a6f6f5b6d90cc85cad365886239e723",
+      "purpose": "Preserved toolchain-version output, including its diagnostics.",
+      "when_full_bytes_are_needed": "Read when reviewing toolchain provenance; this is historical output, not a fresh binary execution."
+    }
+  ],
+  "limitations": [
+    "A listed hash identifies the bytes in the preserved source package; it does not prove execution, current isolation or methodological approval.",
+    "Summaries are extracted from existing records; builds, tests, parser runs, native loads and artifact comparisons were not reexecuted.",
+    "A model must request any omitted file needed for a specific claim and must not represent a summary as an independent audit of that full file.",
+    "Current source code and architectural evidence are still required for Stage 2; this documentation context is not a copy of the complete Kura repository."
+  ]
+}

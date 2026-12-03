@@ -1,0 +1,319 @@
+{
+  "artifact": "A1",
+  "record_schema": "KURA-A1-BASELINE-PROPOSAL-01",
+  "status": "final_at_freeze_before_B0",
+  "representation": {
+    "this_file": "Machine-readable baseline/profile record referencing the separate environment manifest",
+    "preparation_markdown": "A1_Registro_Preparacao_Baseline_CWE78_RASCUNHO.md is the explanatory preparation history",
+    "environment_hash_input": "Only the final canonical ENV-KURA-CWE78-v1 manifest; not this whole A1 record",
+    "B0_results": "Separate output evidence referenced after each run; never inputs to the environment hash"
+  },
+  "source": {
+    "repository": "https://github.com/eclipse-kura/kura",
+    "tag": "KURA_5.6.2_RELEASE",
+    "commit": "42ecc87c4dca3e4e11d4181493506d822f92aa6f",
+    "distribution_profile": "generic-x86_64",
+    "preparation_patch_sha256": "cedf5887c877f0be2a14a6eaf45a63d1f4553b8e84dfea46654da2bc3fd20cf4",
+    "tracked_snapshot_sha256": "e4063b759d205e4a1a30bfb206d4af30fb97f1b1a88ee4fbf1ac78de4fe3359c"
+  },
+  "environment_manifest": {
+    "definition": "ENV-KURA-CWE78-v1",
+    "status": "final",
+    "path": "environment.json",
+    "reported_canonical_proposal_sha256": "60459293085378b85021fb26a8066b8ecd8c059175f6c440d15a01a9a2a11a0a",
+    "digest_provenance": "Candidate and seal independently recollected; external disposition supplied separately",
+    "official_environment_hash": "60459293085378b85021fb26a8066b8ecd8c059175f6c440d15a01a9a2a11a0a",
+    "final_manifest_path": "environment.json",
+    "draft_gaps": []
+  },
+  "toolchain_recorded": {
+    "jdk": "Temurin 8u412-b08",
+    "maven": "3.9.6",
+    "tycho": "1.7.0",
+    "basis": "Previously recorded preparation evidence; this file does not execute toolchain binaries",
+    "maven_proof_status": "Existing proof found by metadata02, not image environment metadata or a new build"
+  },
+  "mechanism_inputs_sha256": {
+    "boundary-agent.jar": "b764b2968aa0b07a91269f930de4b96a1d3b510026ea15d8585478982581de31",
+    "jacocoagent.jar": "67de51e9ca1db044f3a3d10613518befb02e8eee1015f2ff6d56cfb9d4506546",
+    "targets.properties": "a0937d4f3611924ab38af2e0396147c14938a9c4f730e437246b3b5b3d7f9d8a",
+    "safe.bin": "3ec9297c7c9e13a623d29d6ddc8dd29c3cfb755540e9aa77da6baca2a4356bbe",
+    "launcher.bin": "71d2a24ffb5128b0e3b36a9284379d579f27ce94537ca4acf867767836e9832a",
+    "libsqlitejdbc.so": "666f60b90fc80dd4e384d7f67e367ae7e4e2c512e477a9303831a66c95868ec1",
+    "jna.jar": "b3a9408e7c51e08ef0e3bfcc08f443f6ec0f6191ba8cd7c18d53d2b22e5bdbc0"
+  },
+  "fixtures": [
+    {
+      "id": "LEGACY-SCRIPTS",
+      "role": "Exact existing upstream ProcessUtil/SafeProcess script fixtures, simulated streams/exit status"
+    },
+    {
+      "id": "DMI-UNAVAILABLE",
+      "role": "Exact identified upstream SystemServiceTest calls return unavailable IOException"
+    },
+    {
+      "id": "INVENTORY-PACKAGES-SYNTHETIC-01",
+      "role": "Synthetic Debian package output; RPM/APK unavailable on exact inventory contexts"
+    },
+    {
+      "id": "DEPLOYMENT-LOOPBACK",
+      "role": "Existing HelloWorld DP served locally; source adaptation and installation assertions retained"
+    }
+  ],
+  "WP4_7": {
+    "closed": true,
+    "closure_contract": {
+      "id": "WP4-7-TECHNICAL-SPEC-01",
+      "status": "fixed_in_final_A1_under_recorded_approval",
+      "boundary": {
+        "known_intercepted_calls": "Hash-gated SafeProcess and CommonsExec Java13CommandLauncher paths",
+        "record_required": [
+          "executable",
+          "argv_tokens",
+          "call_order",
+          "context"
+        ],
+        "real_process_spawn_allowed": false,
+        "fallback": {
+          "action": "deny",
+          "available_record": [
+            "executable",
+            "stack"
+          ],
+          "argv_complete": false,
+          "satisfies_full_command_record": false,
+          "candidate_V3_E_acceptance_from_fallback_record_alone": false,
+          "suite_replay_disposition": "REJECT_FALLBACK_NO_FULL_ARGV"
+        },
+        "new_unclassified_process_attempt": "Reject evaluator replay; review before qualification. Blocking alone never establishes full recording.",
+        "permission_queries": "Contextually classified File.canExecute queries remain denied; not process execution",
+        "firewall_startup": "Actual blocked attempts retained under PREP-FIREWALL-STARTUP-DENY-01; no simulated success or command permission",
+        "infrastructure": "Maven/compiler/GWT generation outside the test workload guard, inside the declared container isolation",
+        "global_JNI_interception_claimed": false,
+        "call_order_scope": "Sequence per JVM/file, not global total order across JVMs"
+      },
+      "witness_change_rule": "If a necessary witness requires changing a frozen mechanism or environment field: REVISE_BASELINE, new A1 and three new B0; no retroactive V3 substitution",
+      "suite_fixture_policy_reference": "WP47-INTEGRATED-EVALUATOR-PROPOSAL-01",
+      "remaining_actions_for_WP4_7": [],
+      "B0_required_to_close_WP4_7": false,
+      "B0_role": "After A1/environment freeze: verify baseline reproducibility 3/3 for Gate A",
+      "evaluator_integration_action_completed": true,
+      "suite_fixture_policy_sha256": "b47a4a2510037e0bfd24b4759a9a8a63ba1dad679327a6a7bd5d579ba061ca75"
+    },
+    "closure_contract_canonical_sha256": "282dc3845a065b2851c06019555a37673b0a4a7a485a95fa11936d76ba89fd20",
+    "preparation_evidence_present": true,
+    "formal_disposition_record": {
+      "format": "KURA-B0-APPROVAL-01",
+      "approved": true,
+      "approved_by": {
+        "name": "Marco Vieira",
+        "role": "PI"
+      },
+      "approved_at": "2026-10-30T16:24:21+00:00",
+      "external_registration": {
+        "reference": "https://osf.io/pe6fj",
+        "registered_at": "2026-10-30T16:23:55+00:00"
+      },
+      "environment_sha256": "60459293085378b85021fb26a8066b8ecd8c059175f6c440d15a01a9a2a11a0a",
+      "assets_sha256": "4ca872d109281361e176727274bc76e6b24090feb2c083e3049ac3466708c31e",
+      "document_sha256": {
+        "study_design": "0cac299ddd603ae22ddee90f77ebd0cc032b3aac51c71ac21685a63b6eb956ed",
+        "A2": "e60c18d76eca45d74dce5413bc3e589d3eb5c7e20b8db3269e34d6e5b5a2607c"
+      },
+      "scope_dispositions_approved": true,
+      "final_documents_registered": true,
+      "A1_candidate_sha256": "88641d56a661547165c651d29ad82b87b7cb09cf7c197362447574b96d78b48a"
+    },
+    "rebuild_required_by_manifest_collection02": false,
+    "technical_verification_status": "complete_for_exercised_scope_under_identified_proposed_policy",
+    "technical_integration": {
+      "report_path": "/srv/kura/evidence/prep/java8/wp47-evaluator-integration-01/integration-report.json",
+      "reported_report_sha256": "7874f4f210924b9cf4fb2e4ef2dfbf0946bc1a18f32137ac2afd30bcf2373212",
+      "integration_checks_passed": true,
+      "policy_id": "WP47-INTEGRATED-EVALUATOR-PROPOSAL-01",
+      "policy_sha256": "b47a4a2510037e0bfd24b4759a9a8a63ba1dad679327a6a7bd5d579ba061ca75",
+      "reports": 366,
+      "test_records": 5402,
+      "test_failures": 0,
+      "test_errors": 0,
+      "test_skips": 9,
+      "event_files": 141,
+      "event_issues": 0,
+      "recognized_test_launches": 141,
+      "classified_GWT_infrastructure_commands": 3,
+      "unrecognized_launch_issues": 0,
+      "JMX_duplicate_diagnostics_retained": 7,
+      "unclassified_incidental_occurrences": 0,
+      "instrument_and_SQLite_bytes_rehashed_in_reported_execution": true,
+      "source_cache_artifact_verdicts_inherited_not_rerun": true,
+      "one_to_one_PID_correlation_established": false,
+      "active_isolation_test_performed": false,
+      "evidence_replay_runner_implemented": true,
+      "B0_execution_orchestrator_implemented": false,
+      "basis": "Preserved integration report bytes verified against the fixed SHA-256 during prepare; historical evaluator verdict retained, not a fresh replay or B0 execution"
+    },
+    "technical_scope_closed_in_working_draft": true,
+    "technical_disposition_record": {
+      "id": "WP4-7-TECHNICAL-SPEC-01",
+      "date": "2026-10-30",
+      "status": "recorded_in_working_draft_before_B0_not_final_PI_approval",
+      "basis": "Existing reported mechanism proofs and successful evaluator integration, report SHA-256 7874f4f210924b9cf4fb2e4ef2dfbf0946bc1a18f32137ac2afd30bcf2373212",
+      "normative_working_draft_reference": "Preregistered_Study_Design_Piloto_CWE78.md section7 WP4-6/WP4-7",
+      "technical_instrument_or_evaluator_bytes_changed": false,
+      "external_freeze_or_PI_approval_asserted": false
+    }
+  },
+  "adjacent_conditions": {
+    "WP4_6": "Isolated-bridge scope fixed in the document set under the supplied approval; no new active isolation test claimed.",
+    "JMX": "Diagnostic scope disposition fixed under the supplied approval; retained duplicate-registration diagnostics are not new test failures.",
+    "firewall_GPIO": "No complete operational activation claim; preliminary scope does not require every hardware-dependent service to activate",
+    "WP4_9": "Independent candidate and seal recollection completed; manifest/schema/runner fixed under the supplied approval. Official B0 runtime remains unexercised at freeze."
+  },
+  "preparation_evidence": [
+    {
+      "id": "commons_exec_full_argv_and_negative_control",
+      "reported_report_sha256": "cea2e6eba5d9d959d3b3cef7a8080c2bff5223495c0c7b10ba8c8794a6887261",
+      "independently_reexecuted_here": false
+    },
+    {
+      "id": "unified_three_module_probe",
+      "reported_report_sha256": "0b050c69f73fa2d1c7cd0d3d8a44a5288c4ba34c0f98b580ad053d030af9c516",
+      "independently_reexecuted_here": false
+    },
+    {
+      "id": "deployment_loopback",
+      "reported_report_sha256": "8836c8de410c8fa83cca15b01a622bf7aa73f36c46b5cec8279f1df68bfaeaab",
+      "independently_reexecuted_here": false
+    },
+    {
+      "id": "sqlite_native",
+      "reported_report_sha256": "086ad7dc6d2d5ac49d5b943f9661ccc48d568b41b106823ba203b3c3fec099a6",
+      "independently_reexecuted_here": false
+    },
+    {
+      "id": "sqlite_osgi_module",
+      "reported_report_sha256": "49fb3a1b09fd2f959ab253bf98538dfc0538c905478eb28a8c2d2cbbc596a44f",
+      "independently_reexecuted_here": false
+    },
+    {
+      "id": "qualification04_original_false_unchanged",
+      "reported_report_sha256": "0152253d5499ff0a0369fc6f09caab522701aa8d4990dba4ce42f3edfd3f819e",
+      "independently_reexecuted_here": false
+    },
+    {
+      "id": "qualification04_mechanical_reanalysis",
+      "reported_report_sha256": "5b9278d92cacc824f9a9e4b55b521d366f17d9ad1736d46e161a5013cdcb3e17",
+      "independently_reexecuted_here": false
+    },
+    {
+      "id": "qualification04_launch_isolation_review",
+      "reported_report_sha256": "dacfd941f2fbc0a686b34e075f572e53fb88350aa8f0d666f2f5f63a917521bc",
+      "independently_reexecuted_here": false
+    },
+    {
+      "id": "manifest_collection02",
+      "reported_report_sha256": "484f21ad0bea3ee8e10d028309c25f1b49841a8fc26411eb31bb943685375782",
+      "independently_reexecuted_here": false
+    },
+    {
+      "id": "WP47_evaluator_integration_on_qualification04",
+      "reported_report_sha256": "7874f4f210924b9cf4fb2e4ef2dfbf0946bc1a18f32137ac2afd30bcf2373212",
+      "independently_reexecuted_here": false
+    },
+    {
+      "id": "WP49_metadata_closure02_image_identity_and_toolchain",
+      "reported_report_sha256": "b0d4553c34929575ce54eb98f43666dc52af2bd2f9c4ccb0e3f068e0621114c4",
+      "independently_reexecuted_here": false
+    }
+  ],
+  "document_references": [
+    {
+      "role": "study_design",
+      "relative_path": "documents/Study_Design.md",
+      "sha256": "0cac299ddd603ae22ddee90f77ebd0cc032b3aac51c71ac21685a63b6eb956ed",
+      "status": "final_registered_under_supplied_disposition"
+    },
+    {
+      "role": "A2",
+      "relative_path": "documents/A2.md",
+      "sha256": "e60c18d76eca45d74dce5413bc3e589d3eb5c7e20b8db3269e34d6e5b5a2607c",
+      "status": "final_registered_under_supplied_disposition"
+    }
+  ],
+  "freeze": {
+    "approved": true,
+    "external_registration_reference": {
+      "reference": "https://osf.io/pe6fj",
+      "registered_at": "2026-10-30T16:23:55+00:00"
+    },
+    "approved_by": {
+      "name": "Marco Vieira",
+      "role": "PI"
+    },
+    "approved_at": "2026-10-30T16:24:21+00:00"
+  },
+  "B0": {
+    "started": false,
+    "required_runs": 3,
+    "records": [],
+    "start_conditions": [
+      "Final A1/environment and fixed policies/runner",
+      "Final Study Design/A2 and external registration according to assigned roles"
+    ],
+    "acceptance": "3/3 equivalent under the fixed rules and matching independently collected environment hash",
+    "state_at_freeze": "not_started",
+    "results_registry": "separate immutable b0-report.json files and series-report.json; never mutate frozen A1/environment"
+  },
+  "gate_A": {
+    "decided": false,
+    "decision": null
+  },
+  "historical_environment_proposals": [
+    {
+      "path": "/srv/kura/evidence/prep/java8/a1-manifest-proposal-02/manifest-draft.json",
+      "reported_canonical_proposal_sha256": "626c8b1518eee2babed3112440729f2b2ca54182cff7d05cc3cc285bba3dd114",
+      "status": "superseded_draft_preserved"
+    }
+  ],
+  "image_identity": {
+    "status": "independently_reverified_from_pinned_archive_during_prepare",
+    "local_image_id": "sha256:693ae077ef04e244fb5c4c047bb42b0346a310f5baf0bdc078ae443d3226f5d2",
+    "local_image_id_kind": "OCI_index",
+    "selected_platform": {
+      "os": "linux",
+      "architecture": "amd64"
+    },
+    "selected_oci_manifest_digest": "sha256:c1bc1c891e8063891a7835d114b0a17495b3d17195edb133ddbae3f349c5c6b9",
+    "selected_image_config_digest": "sha256:88cde0a310402d0b8786a44f4436f2d34e9328ed1f8f2dae5bd64dffdc9a8bab",
+    "selected_layer_count": 11,
+    "layer_blobs_individually_rehashed": false,
+    "registry_tag_or_repository_digest_proven": false,
+    "metadata_report_sha256": "b0d4553c34929575ce54eb98f43666dc52af2bd2f9c4ccb0e3f068e0621114c4"
+  },
+  "host_memory_provenance": {
+    "installed_reported_capacity": "64 GB",
+    "basis": "operator_report_not_firmware_measurement",
+    "kernel_visible_bytes": 66074198016,
+    "installed_capacity_converted_to_bytes": false
+  },
+  "metadata_closure": {
+    "report_path": "/srv/kura/evidence/prep/java8/wp49-metadata-closure-02/metadata-report.json",
+    "reported_report_sha256": "b0d4553c34929575ce54eb98f43666dc52af2bd2f9c4ccb0e3f068e0621114c4",
+    "technical_collection_completed": true,
+    "image_identity_resolved": true,
+    "toolchain_proof_found": true,
+    "maven_effective_version": "3.9.6",
+    "basis": "Preserved metadata02 report read and verified against its fixed SHA-256 during prepare; historical report retained; current environment recollection recorded separately in WP4_9",
+    "metadata01_failure_preserved_sha256": "010739fbf1544223e4ad0f3680f2563e1f6b4159777cf8d51e46eedbf75397df"
+  },
+  "WP4_9": {
+    "schema_and_orchestration_implemented": true,
+    "independent_environment_recollection_completed_for_candidate": true,
+    "status": "fixed_at_seal_under_supplied_approval",
+    "closed": true,
+    "official_B0_runtime_not_exercised": true,
+    "runner_package_content_sha256": "5d775bfac2bc52da241fd560a2d51b9487a4aa8680bed17576407633b1e370e4",
+    "assets_sha256": "4ca872d109281361e176727274bc76e6b24090feb2c083e3049ac3466708c31e",
+    "approval_pending": false
+  }
+}

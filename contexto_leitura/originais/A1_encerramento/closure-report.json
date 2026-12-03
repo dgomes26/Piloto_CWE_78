@@ -1,0 +1,27 @@
+{
+  "format": "KURA-STAGE1-CLOSURE-COLLECTION-01",
+  "technical_checks_passed": true,
+  "checks": {
+    "sealed_set_integrity": true,
+    "series_three_of_three_and_pinned_reports": true,
+    "tier_definition_matches_frozen_Study_Design": true,
+    "all_nine_captured_stage_controls": true,
+    "all_nine_stopped_container_inspections_match": true,
+    "all_three_environment_before_prestart_after_match": true,
+    "used_worktrees_instrument_and_SQLite_preserved": true,
+    "independently_recollected_final_environment_matches_A1_and_B0": true
+  },
+  "environment_sha256": "60459293085378b85021fb26a8066b8ecd8c059175f6c440d15a01a9a2a11a0a",
+  "three_of_three_equivalent": true,
+  "activity1_3_technical_confirmation_completed": true,
+  "registry_id": "TT-KURA-CWE78-TA-01",
+  "registry_sha256": "a5b66e0c97e06fac11da92aeb11da9ad19e7505c366dd68750b33cd4196d716b",
+  "A1_completion_sha256": "dc174393ae53aa172785f2b8c17d21dc660c86301ae3eaf8fc485132f20bd653",
+  "gate_A_technical_conditions_met": true,
+  "gate_A_decided": false,
+  "output_directory": "/srv/kura/evidence/stage1-closure-01",
+  "frozen_A1_and_runner_modified": false,
+  "build_test_or_container_start_performed": false,
+  "active_isolation_probe_performed": false,
+  "basis": "Post-B0 read-only technical review; no automatic Gate A decision or new safety policy. Candidate-specific reachability/witness obligations remain for A3/A4."
+}
